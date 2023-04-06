@@ -4,7 +4,9 @@ The location where it needs to be changed can be found under `${FoundryInstallDi
 
 Inside this folder there is a single folder called `pdfjs` which needs to be replaced, so rename the existing pdfjs folder to something sensible so that you have a backup of the original version.
 
-## Use the version of pdfjs that will be available in Foundry V11
+There are two ways to do this:
+
+## Option 1: Use the version of pdfjs that will be available in Foundry V11
 
 Download the files that can be found at https://github.com/foundryvtt/pdfjs.git  (from the "Code" button, select "Download ZIP".
 
@@ -12,7 +14,7 @@ Once the file is downloaded, open it and copy the contained `pdfjs-main` into th
 
 (Re)launch your Foundry server, and the latest version of pdfjs should be available from within Foundry.
 
-## Any version of pdfjs
+## Option 2: Any version of pdfjs
 
 Then download a later pdfjs distribution from https://github.com/mozilla/pdf.js/releases/
 
